@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- googlefonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=Pacifico&family=Righteous&display=swap"
+        rel="stylesheet">
+    <!-- stylesheets -->
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>Bookmarker</title>
+</head>
+
+<body>
+    <main class="container">
+        <h1 class="m-auto my-5">Bookmarker</h1>
+        <div class="bookmarkcontent px-3 py-4">
+            <h2 class="text-center mb-4"><i class="fa-solid fa-bookmark"></i>Bookmark your favorite sites<i
+                    class="fa-solid fa-bookmark"></i></h2>
+            <div class="Bookname my-4">
+                <label class="pb-2 fw-semibold" for="bookName"><i class="fa-solid fa-book-bookmark"></i> Site
+                    Name</label>
+                <input class="form-control" type="text" id="bookName" name="Bookname" placeholder="Bookmark Name">
+            </div>
+            <div class="Bookurl mb-4">
+                <label class="pb-2 fw-semibold" for="bookUrl"><i class="fa-solid fa-link"></i> Site URL</label>
+                <input class="form-control" type="text" id="bookUrl" name="Bookurl" placeholder="Website Url">
+            </div>
+
+            <div class="d-flex justify-content-center">
+                <button onclick="addBook()" class="btn btn-submit px-5" type="button">Submit</button>
+            </div>
+        </div>
+        <table id="tableData" class=" table bg-light text-center mt-4 ">
+            <!-- <thead>
+                <tr>
+                    <th class="text-capitalize">index</th>
+                    <th class="text-capitalize">website name</th>
+                    <th class="text-capitalize">visit</th>
+                    <th class="text-capitalize">delete</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Facebook</td>
+                    <td>
+  <a href="" target="_blank" class="btn btn-visit">
+    <i class="fa-solid fa-eye me-2"></i>Visit
+  </a>
+</td>
+                    <td><button class="btn btn-delete"><i class="fa-solid fa-trash-can me-2"></i>Delete</button></td>
+                </tr>
+            </tbody> -->
+        </table>
+    </main>
+    <script src="JS/main.js"></script>
+</body>
+
+</html>
